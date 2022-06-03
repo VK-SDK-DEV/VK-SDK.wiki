@@ -1,1 +1,2 @@
-Welcome to the VK-SDK wiki!
+Добро пожаловать на документацию VK-SDK!
+
